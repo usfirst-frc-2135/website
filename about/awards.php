@@ -14,6 +14,21 @@ require 'inc/header.php';
 
     <!--  -->
     <div class="card mb-3">
+      <div class="row m-0 mt-3 mb-3">
+        <div class="col-sm-3 order-1 order-sm-1">
+          <img class="img-fluid" src="/about/img/about_awards/2026_CCC_Winner.jpg" alt="2026_CCC_Winner">
+        </div>
+        <div class="col-sm-9 order-2 order-sm-2">
+          <h2>2026 Capital City Classic Winner</h2>
+          <p>
+            The Capital City Classic Winner Award celebrates the Alliance that wins the final match of the competition. Team 2135 B-bot won this award with Team 1678 - Citrus Circuits, Team 841 - BioMechs B-bot, and Team 5458 - Digital Minds, going undefeated in the Elimination Round.
+          </p>
+        </div>
+      </div>
+    </div>
+ 
+    
+    <div class="card mb-3">
       <div class="row bg-body-secondary m-0 mt-3 mb-3">
         <div class="col-sm-9 order-2 order-sm-1">
           <h2>2026 FIRST Leadership Award Semi-Finalist</h2>
