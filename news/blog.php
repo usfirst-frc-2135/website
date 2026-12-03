@@ -11,7 +11,21 @@ require 'inc/header.php';
   <div class="row p-2">
     <h1 class="fw-bold mt-3">Blog</h1>
     <hr>
-
+    <div class="card bg-body-secondary m-0 mb-3">
+      <div class="card-header">
+        <h2>2026-2027</h2>
+      </div>
+      <div class="card-body row">
+        <div class="col-sm-8 mb-2"> <img class="img-fluid" src="/news/img/blog/blog2026-27.jpg" alt="BLOG_2026-27 IMG"> </div>
+        <div class="col-sm-4 text-center">
+          <a id="blog-26-09" class="btn btn-secondary btn-sm col-6 m-1" href="https://docs.google.com/document/d/1-ZXavbS_QlfYehvu4mdNw8Hb0btaO9V-zndui_P4CkY/edit?usp=sharing">September 2026</a>
+          <a id="blog-26-08" class="btn btn-secondary btn-sm col-6 m-1" href="https://docs.google.com/document/d/1tOCL1Ypt4tjT8AEBfvizX6iQwynFcj8O_iq78J4E7IQ/edit?usp=sharing">August 2026</a>
+          <a id="blog-26-06" class="btn btn-secondary btn-sm col-6 m-1" href="https://docs.google.com/document/d/1y2yXJLj2vg4UQPcXOU8EGQgNK86veR6XPLYN37BSOzw/edit?usp=sharing">Summer 2026</a>
+        </div>
+        <div class="col-sm-1"></div>
+      </div>
+    </div>
+          
     <div class="card m-0 mb-3">
       <div class="card-header">
         <h2>2025-2026</h2>
