@@ -41,8 +41,11 @@ require 'inc/header.php';
               <tr>
                 <td> <strong>Anika K.</strong><br>Mechanical Design Lead</td>
               </tr>
-               <tr>
+              <tr>
                 <td> <strong>Ryka G.</strong><br>Mechanical Design Lead</td>
+              </tr>
+              <tr>
+                <td> <strong>Angelica Y.</strong><br>Mechanical Design Lead</td>
               </tr>
             </tbody>
           </table>
@@ -72,6 +75,9 @@ require 'inc/header.php';
             <tbody>
               <tr>
                 <td><strong>Aleeza S.</strong> <br>Control Systems/Programming Lead</td>
+              </tr>
+              <tr>
+                <td><strong>Iman S.</strong> <br>Control Systems/Programming Lead</td>
               </tr>
             </tbody>
           </table>
