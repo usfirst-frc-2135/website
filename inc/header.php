@@ -51,7 +51,7 @@
 
   <!-- Fixed navbar -->
   <nav class="navbar navbar-expand-sm bg-dark sticky-top" data-bs-theme="dark">
-    <a class="navbar-brand ms-2" href="/home.php"><img src="/assets/2135-Yellow.png" height="24" alt="2135-Logo"></a>
+    <a class="navbar-brand ms-2" href="/home.php"><img src="assets/favicon.png" height="24" alt="2135-Logo"></a>
     <button class="navbar-toggler navbar-dark me-2" type="button" data-bs-toggle="collapse" data-bs-target="#menuItems" aria-controls="menuItems" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon navbar-dark"></span>
     </button>

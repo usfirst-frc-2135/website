@@ -2,5 +2,6 @@ _compareTemp
 _notes
 
 Thumbs.db
+.DS_Store
 
 ./scouting_web
