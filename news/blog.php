@@ -18,6 +18,8 @@ require 'inc/header.php';
       <div class="card-body row">
         <div class="col-sm-8 mb-2"> <img class="img-fluid" src="/news/img/blog/blog2026-27.jpg" alt="BLOG_2026-27 IMG"> </div>
         <div class="col-sm-4 text-center">
+          <a id="blog-26-09" class="btn btn-secondary btn-sm col-6 m-1" href="https://docs.google.com/document/d/1Nvmp6x_XNNagTu1UN-RH5hImq68IHNHMzg-hr3PFvmo/edit?usp=sharing">November 2026</a>
+          <a id="blog-26-09" class="btn btn-secondary btn-sm col-6 m-1" href="https://docs.google.com/document/d/1wpx_1LmEdPdv3TdCrnCQQt2Zxovgstq330GbF-2dDT0/edit?usp=sharing">October 2026</a>
           <a id="blog-26-09" class="btn btn-secondary btn-sm col-6 m-1" href="https://docs.google.com/document/d/1-ZXavbS_QlfYehvu4mdNw8Hb0btaO9V-zndui_P4CkY/edit?usp=sharing">September 2026</a>
           <a id="blog-26-08" class="btn btn-secondary btn-sm col-6 m-1" href="https://docs.google.com/document/d/1tOCL1Ypt4tjT8AEBfvizX6iQwynFcj8O_iq78J4E7IQ/edit?usp=sharing">August 2026</a>
           <a id="blog-26-06" class="btn btn-secondary btn-sm col-6 m-1" href="https://docs.google.com/document/d/1y2yXJLj2vg4UQPcXOU8EGQgNK86veR6XPLYN37BSOzw/edit?usp=sharing">Summer 2026</a>
