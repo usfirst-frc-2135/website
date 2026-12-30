@@ -43,55 +43,40 @@ require 'inc/header.php';
       <li data-bs-target="#carouselMain" data-bs-slide-to="7"></li>
       <li data-bs-target="#carouselMain" data-bs-slide-to="8"></li>
       <li data-bs-target="#carouselMain" data-bs-slide-to="9"></li>
-      <li data-bs-target="#carouselMain" data-bs-slide-to="10"></li>
-      <li data-bs-target="#carouselMain" data-bs-slide-to="11"></li>
-      <li data-bs-target="#carouselMain" data-bs-slide-to="12"></li>
-      <li data-bs-target="#carouselMain" data-bs-slide-to="13"></li>
     </ol>
 
     <div class="carousel-inner" role="listbox">
       <div class="carousel-item active" role="option">
-        <img src="/news/img/slides/2025-26/2026_SacD_pit.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_00" alt="Slide_00">
+        <img src="/news/img/slides/2026-27/2026_CCC_Scouts.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_00" alt="Slide_00">
       </div>
       <div class="carousel-item" role="option">
-        <img src="/news/img/slides/2025-26/2026_SacD_Toph.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_01" alt="Slide_01">
+        <img src="/news/img/slides/2026-27/2026_CCC_pit.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_01" alt="Slide_01">
       </div>
       <div class="carousel-item" role="option">
-        <img src="/news/img/slides/2025-26/2026_SacD_Award.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_02" alt="Slide_02">
+        <img src="/news/img/slides/2026-27/2026_CCC_driveteams.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_02" alt="Slide_02">
       </div>
       <div class="carousel-item" role="option">
-        <img src="/news/img/slides/2025-26/2026_SacD_team.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_03" alt="Slide_03">
+        <img src="/news/img/slides/2026-27/2026_CCC_Bbot.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_03" alt="Slide_03">
       </div>
       <div class="carousel-item" role="option">
-        <img src="/news/img/slides/2025-26/2026_CCD_stands.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_04" alt="Slide_04">
+        <img src="/news/img/slides/2026-27/2026_CCC_Team.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_04" alt="Slide_04">
       </div>
       <div class="carousel-item" role="option">
-        <img src="/news/img/slides/2025-26/2026_CCD_pit.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_05" alt="Slide_05">
+        <img src="/news/img/slides/2026-27/2026_MTTD_pit.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_05" alt="Slide_05">
       </div>
       <div class="carousel-item" role="option">
-        <img src="/news/img/slides/2025-26/2026_CCD_Nominees.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_06" alt="Slide_06">
+        <img src="/news/img/slides/2026-27/2026_MTTD_stands.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_06" alt="Slide_06">
       </div>
       <div class="carousel-item" role="option">
-        <img src="/news/img/slides/2025-26/2026_CCD_SemiFinalist.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_07" alt="Slide_07">
+        <img src="/news/img/slides/2026-27/2026_MTTD_Toph.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_07" alt="Slide_07">
       </div>
       <div class="carousel-item" role="option">
-        <img src="/news/img/slides/2025-26/2026_CCD_team.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_08" alt="Slide_08">
+        <img src="/news/img/slides/2026-27/2026_MTTD_driveteam.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_08" alt="Slide_08">
       </div>
       <div class="carousel-item" role="option">
-        <img src="/news/img/slides/2025-26/2026_DCMP_pit.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_09" alt="Slide_09">
+        <img src="/news/img/slides/2026-27/2026_MTTD_team.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_09" alt="Slide_09">
       </div>
-      <div class="carousel-item" role="option">
-        <img src="/news/img/slides/2025-26/2026_DCMP_drive.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_10" alt="Slide_10">
-      </div>
-      <div class="carousel-item" role="option">
-        <img src="/news/img/slides/2025-26/2026_DCMP_stands.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_11" alt="Slide_11">
-      </div>
-      <div class="carousel-item" role="option">
-        <img src="/news/img/slides/2025-26/2026_DCMP_field.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_12" alt="Slide_12">
-      </div>
-      <div class="carousel-item" role="option">
-        <img src="/news/img/slides/2025-26/2026_DCMP_team.jpg" class="d-block w-100" data-src="holder.js/1140x500/auto/#555:#333/text:Slide_13" alt="Slide_13">
-      </div>
+     
     </div>
 
     <a class="carousel-control-prev" data-bs-target="#carouselMain" type="button" data-bs-slide="prev">
